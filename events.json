@@ -4786,18 +4786,18 @@
   },
   "20270709-hairspray-by-tex-arts": {
     "slug": "20270709-hairspray-by-tex-arts",
-    "url": "https://ctxlivetheatre.com/productions/20270709-hairspray-by-tex-arts/",
+    "url": "http://ctxlivetheatre.com/productions/20270709-hairspray-by-tex-arts/",
     "title": "Hairspray by Tex-Arts",
     "category": "Productions",
-    "date_text": "Jul. 09 - Aug. 08, 2027",
-    "start_date": "2027-07-09",
-    "end_date": "2027-08-08",
-    "days_of_week": "",
-    "venue_name": "Tex-Arts",
-    "venue_address": "1110 Ranch Road 620 S Lakeway, TX, 78734",
+    "date_text": "Jan. 16 - Jan. 24, 2026 Fridays-Saturdays",
+    "start_date": "2026-01-16",
+    "end_date": "2026-01-24",
+    "days_of_week": "Fridays-Saturdays",
+    "venue_name": "Waco Civic Theatre",
+    "venue_address": "1517 Lake Air Drive Waco, TX, 76717",
     "rss_description_html": "",
     "rss_description": "",
-    "html_synopsis": "The 1950s are out, and change is in the air!&nbsp;Hairspray, winner of eight Tony&nbsp;Awards, including Best Musical, is a family-friendly musical, piled bouffant-high with laughter, romance and deliriously tuneful songs."
+    "html_synopsis": "Jason Robert Brown’s powerful and moving song cycle,&nbsp;Songs for a New World — a stunning collection of stories about life, love, and the moments that define us. From the deck of a Spanish sailing ship to the top of a New York penthouse, each song captures a pivotal “new world” moment — when decisions are made, dreams are tested, and hearts are laid bare. With unforgettable music and soul-stirring lyrics, this production is an incredible showcase for passionate, dynamic vocalists and storytellers."
   },
   "20270212-i-love-you-youre-perfect-now-change-by-te": {
     "slug": "20270212-i-love-you-youre-perfect-now-change-by-te",
@@ -11563,5 +11563,20 @@
     "rss_description_html": "<p class=\"p3\">We invite you to take a peek behind the curtain into the creative process and development of a new holiday play for family audiences.</p>\n<p class=\"p3\">Based upon Gail Rock&rsquo;s Christopher Award-winning novel, \"<em>The House Without a Christmas Tree,</em>\" this is a story sure to warm the hearts of young and old alike. In 1946 Nebraska, a young girl named Addie desperately craves a Christmas tree, but her widower father refuses due to events from the family's past. Just when Addie has given up hope, something truly extraordinary happens.&nbsp;It changes her relationship with her father and helps her reach out to others in the true spirit of Christmas.</p>\n<p class=\"p3\">Adapted for the stage by Rod Caspers and J. Richard Smith.</p>\n<p class=\"p4\">Workshop Company Members include: Leslie Vander Gheynst, Laura Huffman Powell, Sam Grimes, Julie Wright, Hans Venable, Sarah Rinner, Jonathan Borden, Scarlett Teague, Zoe Riemer, and young performers from the PreProfessional Company at Zach Theater.</p>\n<p class=\"p11\">Meet the Organizer</p>\n<p class=\"p12\">Rick Smith</p>\n<p class=\"p15\">8605 Silverthorne St</p>\n<p class=\"p15\">Austin, TX</p>\n<p class=\"p15\"><span class=\"s1\"><a href=\"tel:15127990614\">+1 (512) 799-0614</a></span></p>\n<p>&nbsp;</p>",
     "rss_description": "We invite you to take a peek behind the curtain into the creative process and development of a new holiday play for family audiences. Based upon Gail Rock’s Christopher Award-winning novel, \"The House Without a Christmas Tree,\" this is a story sure to warm the hearts of young and old alike. In 1946 Nebraska, a young girl named Addie desperately craves a Christmas tree, but her widower father refuses due to events from the family's past. Just when Addie has given up hope, something truly extraordinary happens. It changes her relationship with her father and helps her reach out to others in the true spirit of Christmas. Adapted for the stage by Rod Caspers and J. Richard Smith. Workshop Company Members include: Leslie Vander Gheynst, Laura Huffman Powell, Sam Grimes, Julie Wright, Hans Venable, Sarah Rinner, Jonathan Borden, Scarlett Teague, Zoe Riemer, and young performers from the PreProfessional Company at Zach Theater. Meet the Organizer Rick Smith 8605 Silverthorne St Austin, TX +1 (512) 799-0614",
     "html_synopsis": "&nbsp;"
+  },
+  "20261215-la-pastorela-folklorica-by-guadalupe-cult": {
+    "slug": "20261215-la-pastorela-folklorica-by-guadalupe-cult",
+    "url": "http://ctxlivetheatre.com/productions/20261215-la-pastorela-folklorica-by-guadalupe-cult/",
+    "title": "La Pastorela Folklórica by Guadalupe Cultural Arts Center",
+    "category": "Productions",
+    "date_text": "Dec. 15 Tuesday",
+    "start_date": "",
+    "end_date": "",
+    "days_of_week": "",
+    "venue_name": "Guadalupe Cultural Arts Center",
+    "venue_address": "1301 Guadalupe St San Antonio, TX, 78207",
+    "rss_description_html": "",
+    "rss_description": "",
+    "html_synopsis": "La Pastorela Folklórica by traditional Guadalupe Cultural Arts Center"
   }
 }
